@@ -9,7 +9,7 @@ Hệ thống được xây dựng bằng Python kết hợp với giao diện Ni
 -	Trình duyệt Google Chrome hoặc Microsoft Edge.
 -	Kết nối Internet khi cài đặt thư viện lần đầu.
 3. Hướng dẫn cài đặt và khởi chạy
--Bước 1. Chuẩn bị thư mục
+- Bước 1. Chuẩn bị thư mục
 Giải nén toàn bộ thư mục SaleMate. Mở Visual Studio Code, chọn File → Open Folder và mở thư mục chứa file app.py.
 Chọn Terminal → New Terminal.
 -Bước 2. Tạo môi trường Python

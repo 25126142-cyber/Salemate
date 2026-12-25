@@ -4,15 +4,15 @@ Hệ thống phân tích sản phẩm và khuyến nghị bán hàng thông minh
 SaleMate là website hỗ trợ người bán phân tích dữ liệu bán hàng, đánh giá mức độ đóng góp của sản phẩm, đề xuất hành động kinh doanh, dự báo lượng bán và gợi ý sản phẩm mua kèm.
 Hệ thống được xây dựng bằng Python kết hợp với giao diện NiceGUI, giúp người dùng dễ dàng thao tác mà không cần có kiến thức lập trình.
 2. Yêu cầu môi trường
-•	Python 3.12.
-•	Visual Studio Code hoặc công cụ lập trình Python tương đương.
-•	Trình duyệt Google Chrome hoặc Microsoft Edge.
-•	Kết nối Internet khi cài đặt thư viện lần đầu.
+- Python 3.12.
+-	Visual Studio Code hoặc công cụ lập trình Python tương đương.
+-	Trình duyệt Google Chrome hoặc Microsoft Edge.
+-	Kết nối Internet khi cài đặt thư viện lần đầu.
 3. Hướng dẫn cài đặt và khởi chạy
-Bước 1. Chuẩn bị thư mục
+-Bước 1. Chuẩn bị thư mục
 Giải nén toàn bộ thư mục SaleMate. Mở Visual Studio Code, chọn File → Open Folder và mở thư mục chứa file app.py.
 Chọn Terminal → New Terminal.
-Bước 2. Tạo môi trường Python
+-Bước 2. Tạo môi trường Python
 py -3.12 -m venv .venv
 Bước 3. Cài đặt các thư viện
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt

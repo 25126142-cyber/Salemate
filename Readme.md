@@ -40,34 +40,34 @@ Tệp	Chức năng
 - mlxtend	Áp dụng thuật toán FP-Growth.
 - sqlite3	Lưu trữ trạng thái, đơn mô phỏng và kết quả mô hình.
 6. Hướng dẫn sử dụng website
-6.1. Tổng quan
+  6.1. Tổng quan
 -	Chọn kỳ phân tích và quốc gia.
 -	Theo dõi doanh thu, sản lượng, số hóa đơn và giá trị đơn hàng trung bình.
 -	Quan sát biểu đồ xu hướng doanh thu và cơ cấu nhóm sản phẩm ABC.
-- 6.2. Sản phẩm
+  6.2. Sản phẩm
 - Tìm kiếm theo tên hoặc mã sản phẩm (SKU).
 -	Lọc theo nhóm A, B hoặc C.
 -	Nhấn vào tên sản phẩm để xem thông tin chi tiết.
 -	Xuất bảng kết quả dưới dạng CSV.
-6.3. Hành động
+  6.3. Hành động
 -	Xem danh sách sản phẩm cần rà soát hoặc ưu tiên phát triển.
 -	Đọc số liệu và căn cứ của từng khuyến nghị.
 -	Cập nhật trạng thái, nhập ghi chú và nhấn Lưu.
-6.4. Gợi ý mua kèm
+  6.4. Gợi ý mua kèm
 -	Nhấn Huấn luyện & đánh giá để chạy thuật toán FP-Growth nếu chưa có kết quả.
 -	Xem danh sách các cặp sản phẩm thường được mua cùng nhau.
 -	Xem các chỉ số Support, Confidence, Lift và kết quả đánh giá.
 -	Nhấn Thử trong giỏ hàng để trải nghiệm gợi ý.
-6.5. Dự báo
+  6.5. Dự báo
 -	Chọn sản phẩm cần dự báo.
 -	Nhấn Tính dự báo.
 -	Xem lượng bán ước tính cho tuần tiếp theo, phương pháp dự báo được lựa chọn và sai số nếu đủ dữ liệu.
-6.6. Cửa hàng demo
+  6.6. Cửa hàng demo
 -	Tìm kiếm sản phẩm và nhấn dấu + để thêm vào giỏ hàng.
 -	Quan sát danh sách sản phẩm được gợi ý mua kèm.
 -	Thêm hoặc điều chỉnh số lượng sản phẩm.
 -	Nhấn Tạo đơn demo để hoàn tất đơn hàng mô phỏng.
-6.7. Dữ liệu & kiểm tra
+  6.7. Dữ liệu & kiểm tra
 -	Kiểm tra chất lượng dữ liệu đầu vào.
 -	Xem số dòng hợp lệ và số dòng bị loại.
 -	Tải dữ liệu mới theo cấu trúc mẫu nếu cần.
@@ -75,14 +75,14 @@ Tệp	Chức năng
 -	Nhấn Dùng lại nguồn đi kèm để khôi phục dữ liệu ban đầu.
 7. Gợi ý trải nghiệm nhanh
 Để trải nghiệm các chức năng chính của SaleMate, người dùng có thể thực hiện theo trình tự:
-1.	Mở trang Tổng quan.
-2.	Chọn kỳ phân tích 28 ngày cuối và quốc gia France.
-3.	Tìm sản phẩm RABBIT NIGHT LIGHT (SKU: 23084).
-4.	Xem danh sách khuyến nghị tại trang Hành động.
-5.	Thực hiện dự báo lượng bán.
-6.	Huấn luyện và xem kết quả gợi ý mua kèm.
-7.	Trải nghiệm giỏ hàng tại Cửa hàng demo.
-8. Nguồn dữ liệu
+  1.	Mở trang Tổng quan.
+  2.	Chọn kỳ phân tích 28 ngày cuối và quốc gia France.
+  3.	Tìm sản phẩm RABBIT NIGHT LIGHT (SKU: 23084).
+  4.	Xem danh sách khuyến nghị tại trang Hành động.
+  5.	Thực hiện dự báo lượng bán.
+  6.	Huấn luyện và xem kết quả gợi ý mua kèm.
+  7.	Trải nghiệm giỏ hàng tại Cửa hàng demo.
+  8. Nguồn dữ liệu
 -	Tên bộ dữ liệu: Online Retail.
 -	Nguồn: UCI Machine Learning Repository.
 -	Số dòng dữ liệu gốc: 541.909.

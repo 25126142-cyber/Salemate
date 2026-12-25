@@ -1,0 +1,5 @@
+nicegui==4.2.0
+pandas==2.2.3
+numpy==2.3.5
+scikit-learn==1.8.0
+mlxtend==0.23.4
